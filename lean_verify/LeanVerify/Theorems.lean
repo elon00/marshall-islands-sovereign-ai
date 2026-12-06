@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms marshall_islands_sovereign_ai_paused_fail_closed
+#print axioms marshall_islands_sovereign_ai_bad_sig_fail_closed
+#print axioms marshall_islands_sovereign_ai_replay_rejected
+#print axioms marshall_islands_sovereign_ai_exec_preserves_quota
+end LeanVerify
